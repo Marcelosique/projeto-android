@@ -52,21 +52,26 @@ header{
     background-color: var(--c5);
     height: 200px;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.308);
-    background: linear-gradient(to top, var(--c5), var(--c2))
+    background: linear-gradient(to top, var(--c5), var(--c2));
+    padding-top: 40px;
+    text-align: center;
 }
 
 header h1{
 
     color: var(--c1);
     font-size: 3em;
-    text-align: center;
-    padding-top: 50px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 4px black;
 }
 
 header p{
     margin: auto;
-    text-align: center;
-    padding: 17px;
+    max-width: 600px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 50px;
     font-size: 1.2em;
     color: var(--c1);
 }
