@@ -111,7 +111,6 @@ main{
 }
 
 main h1{
-    background-color: red;
     font-family: 'android', Helvetica, sans-serif;
     color: var(--c6);
     font-size: 1.7em;
