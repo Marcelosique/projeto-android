@@ -79,6 +79,7 @@ header p{
 nav{
     background-color: var(--c5);
     font-weight: bold;
+    margin-top: 0px;
     padding: 10px;
 }
 
